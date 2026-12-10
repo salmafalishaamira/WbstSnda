@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Wawacan | Salma's Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:italic,wght@0,400;1,700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+            --lace: #fdf2f4;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-family: 'Dancing Script', cursive; font-size: 1.8rem; color: var(--dark-pink); }
+        nav a { text-decoration: none; color: var(--text-brown); margin-left: 20px; font-weight: 500; }
+
+        /* MAIN CONTENT */
+        .content-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .materi-box {
+            background: var(--white);
+            border-radius: 30px;
+            padding: 50px;
+            border: 2px dashed var(--ribbon-pink);
+            box-shadow: 12px 12px 0px var(--ribbon-pink);
+        }
+
+        .materi-header { text-align: center; margin-bottom: 50px; }
+        .materi-header h1 { font-family: 'Dancing Script', cursive; font-size: 4rem; color: var(--dark-pink); margin: 0; }
+
+        /* PHOTO GALLERY */
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .photo-item {
+            border-radius: 20px;
+            overflow: hidden;
+            border: 3px solid var(--ribbon-pink);
+            background: var(--lace);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo-caption {
+            padding: 10px;
+            text-align: center;
+            font-size: 0.9rem;
+            font-style: italic;
+            background: var(--white);
+        }
+
+        /* VIDEO SECTION */
+        .video-wrapper {
+            background: var(--lace);
+            padding: 20px;
+            border-radius: 25px;
+            margin: 40px 0;
+            border: 1px solid var(--ribbon-pink);
+        }
+
+        .iframe-container {
+            position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 15px;
+        }
+
+        .iframe-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+        /* TYPOGRAPHY */
+        .materi-body h2 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--dark-pink);
+            font-size: 2.5rem;
+            margin-top: 40px;
+            border-left: 5px solid var(--ribbon-pink);
+            padding-left: 15px;
+        }
+
+        .materi-body p, .materi-body li {
+            line-height: 1.9;
+            font-size: 1.15rem;
+            text-align: justify;
+        }
+
+        .highlight-card {
+            background: var(--lace);
+            padding: 25px;
+            border-radius: 20px;
+            margin: 20px 0;
+            border: 1px dashed var(--dark-pink);
+        }
+
+        footer { text-align: center; padding: 60px; font-family: 'Dancing Script', cursive; font-size: 1.4rem; color: var(--dark-pink); }
+
+        .btn-back {
+            display: inline-block; margin-top: 40px; padding: 12px 35px; background: var(--ribbon-pink);
+            color: white; text-decoration: none; border-radius: 30px; font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem; transition: 0.3s;
+        }
+        .btn-back:hover { background: var(--dark-pink); transform: scale(1.05); }
+
+        @media (max-width: 768px) { .photo-gallery { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Seratan Salma ୨୧</div>
+        <nav>
+            <a href="biodata.html">Biodata</a>
+            <a href="daftar isi.html">Daftar isi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="content-container">
+        <div class="materi-box">
+            <div class="materi-header">
+                <span>୨୧ 🌸 ୨୧</span>
+                <h1>Materi Wawacan</h1>
+                <p>Carita Panjang dina Wangun Pupuh</p>
+            </div>
+
+            <div class="video-wrapper">
+                <div class="iframe-container">
+                    <iframe 
+                        src="https://youtu.be/3mOnGFhWn7I?si=UQBTAagN6qyG0KkK" 
+                        title="Video Beluk Wawacan" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p style="text-align: center; font-family: 'Dancing Script'; font-size: 1.2rem; color: var(--dark-pink); margin-top: 15px;">
+                    🎀 Vidéo Dokumentasi Maca Wawacan ku Salma 🎀
+                </p>
+            </div>
+
+            <div class="materi-body">
+                <h2>A. Wangenan Wawacan</h2>
+                <p>
+                    <b>Wawacan</b> téh nyaéta karangan panjang anu disusun dina wangun pupuh. Disebut wawacan sabab cara macana biasana dihaleuangkeun (dibelukkeun), janten pamiarsa téh "maca" carita anu panjang ngagunakeun rupa-rupa aturan pupuh. Wawacan miboga alur carita anu jéntré, aya tokohna, aya latarna, sarta biasana ngandung unsur pamohalan (teu asup akal).
+                </p>
+
+                <div class="highlight-card">
+                    <b>Bédana Wawacan jeung Guguritan:</b>
+                    <ul>
+                        <li><b>Wawacan:</b> Karanganana panjang, eusina mangrupa carita (naratif).</li>
+                        <li><b>Guguritan:</b> Karanganana pondok, eusina mangrupa éksprési rasa (lirik).</li>
+                    </ul>
+                </div>
+
+                <h2>B. Struktur Wawacan</h2>
+                <p>Wawacan miboga struktur tulisan anu baku, di antarana:</p>
+                <ol>
+                    <li><b>Manggalasastra (Bubuka):</b> Bagian anu eusina sanduk-sanduk (ménta widi) ka Gusti nu Maha Suci sarta nembongkeun kasorangan nu nulis.</li>
+                    <li><b>Eusi (Isi):</b> Bagian utama anu nyaritakeun lalakon ti mimiti nepi ka réngsé.</li>
+                    <li><b>Panutup (Kolofon):</b> Bagian ahir anu eusina titi mangsa ditulisna naskah sarta harepan nu nulis.</li>
+                </ol>
+
+                <h2>C. Sajarah Wawacan di Tatar Sunda</h2>
+                <p>
+                    Wawacan asup ka Tatar Sunda téh tina pangaruh sastra Jawa (Mataram) dina abad ka-17. Mimitina mah wawacan téh ditulis dina basa Jawa, tapi lila-lila ditarjamahkeun sarta dijieun naskah asli dina basa Sunda. Baheula mah wawacan téh jadi hiburan anu kacida dipikaresepna ku masarakat dina acara salametan atanapi hajatan.
+                </p>
+
+                <div class="highlight-card">
+                    <b>Conto Wawacan anu Kasohor:</b>
+                    <ul>
+                        <li>Wawacan Panji Wulung (Karya R.H. Muhammad Musa)</li>
+                        <li>Wawacan Purnama Alam (Karya R. Suriadiredja)</li>
+                        <li>Wawacan Rengganis</li>
+                    </ul>
+                </div>
+
+                <h2>D. Cara Maca Wawacan</h2>
+                <p>
+                    Maca wawacan téh disebutna <b>Beluk</b>. Jalma anu macana disebut <b>Juru Beluk</b>. Sorana kudu ditaékeun (melengking) dumasar kana aturan pupuh anu nuju dibaca. Ieu téh mangrupa seni anu meryogikeun tanaga sarta sora anu kuat pisan.
+                </p>
+            </div>
+
+            <div style="text-align: center;">
+                <a href="daftar isi.html" class="btn-back">🎀 Balik deui ka Daptar Materi 🎀</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Damelan Salma kalayan asih ୨୧ 2026
+    </footer>
+
+</body>
+</html>

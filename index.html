@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pangeling-ngeling Basa Sunda | Salma</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:italic,wght@0,400;1,700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+        }
+
+        /* Navigasi */
+        header {
+            background-color: var(--white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: var(--dark-pink);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-brown);
+            margin-left: 20px;
+            font-size: 1rem;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--dark-pink);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: var(--dark-pink);
+            margin: 10px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .hero p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.3rem;
+            color: #a8767e;
+        }
+
+        /* Layout Grid */
+        .main-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 25px;
+            padding: 30px;
+            border: 2px dashed var(--ribbon-pink);
+            box-shadow: 10px 10px 0px var(--ribbon-pink);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--dark-pink);
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        /* Daptar Eusi Style */
+        .daftar-eusi {
+            grid-column: span 2;
+        }
+
+        .materi-flex {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .materi-box {
+            min-width: 250px;
+            flex: 1;
+        }
+
+        .materi-box h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark-pink);
+            font-size: 1.5rem;
+            border-bottom: 1px solid var(--soft-pink);
+            padding-bottom: 5px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            padding: 8px 0;
+            font-size: 1.05rem;
+        }
+
+        ul li::before {
+            content: "୨୧ ";
+            color: var(--ribbon-pink);
+        }
+
+        a {
+            color: var(--text-brown);
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        a:hover {
+            color: var(--dark-pink);
+            text-decoration: underline;
+        }
+
+        .bow-icon {
+            display: block;
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--dark-pink);
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.4rem;
+            color: var(--dark-pink);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-container {
+                grid-template-columns: 1fr;
+            }
+
+            .daftar-eusi {
+                grid-column: span 1;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Seratan Salma ୨୧</div>
+        <nav>
+            <a href="biodata.html">Biodata</a>
+            <a href="daftar isi.html">Daftar isi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <span class="bow-icon">୨୧</span>
+        <h1>Wilujeng Sumping di Website Salma</h1>
+        <p>Arsip Pangajaran Basa Sunda • Kelas X, XI & XII</p>
+    </section>
+
+    <div class="main-container">
+
+        <div class="card" id="biodata">
+            <h2>Biodata</h2>
+            <p><b>Wasta:</b> Salma</p>
+            <p><b>Kelas:</b> Sabelas Dalapan (XI-8)</p>
+            <p><b>Karesep:</b> Diajar Basa & Budaya Sunda</p>
+            <p style="font-style: italic; font-size: 0.95rem; margin-top: 20px; color: var(--dark-pink);">
+                "Ngamumulé budaya sorangan, sangkan hanteu tumpur ku mangsa."
+            </p>
+        </div>
+
+        <div class="card" id="kontak">
+            <h2>Hubungi Salma</h2>
+            <p>Pami badé naroskeun materi, mangga tiasa ka dieu:</p>
+            <ul>
+                <li>Instagram: <a href="https://instagram.com/strawberriessal" target="_blank">@strawberriessal</a></li>
+                <li>WhatsApp: <a href="https://wa.me/62881024452085" target="_blank">0881024452085</a></li>
+            </ul>
+        </div>
+
+        <div class="card daftar-eusi" id="materi">
+            <h2>Daptar Eusi Materi</h2>
+
+            <div class="materi-flex">
+
+                <!-- KELAS X -->
+                <div class="materi-box">
+                    <h3>Kelas X (Sapuluh)</h3>
+                    <ul>
+                        <li><a href="materi babad.html">Materi Babad</a></li>
+                        <li><a href="materi aksara.html">Carita Aksara</a></li>
+                        <li><a href="materi biantara.html">Materi Biantara</a></li>
+                        <li><a href="materi kawih.html">Aksara Kawih</a></li>
+                    </ul>
+                </div>
+
+                <!-- KELAS XI -->
+                <div class="materi-box">
+                    <h3>Kelas XI (Sabelas)</h3>
+                    <ul>
+                        <li><a href="materi carpon.html">Materi Carpon</a></li>
+                        <li><a href="materi biografi.html">Materi Biografi</a></li>
+                        <li><a href="materi wawacan.html">Materi Wawacan</a></li>
+                        <li><a href="materi sisindiran.html">Materi Sisindiran</a></li>
+                    </ul>
+                </div>
+
+                <!-- KELAS XII -->
+                <div class="materi-box">
+                    <h3>Kelas XII (Dua Belas)</h3>
+                    <ul>
+                        <li><a href="materi pedaran tradisi.html">Materi Pedaran Tradisi</a></li>
+                        <li><a href="materi wayang.html">Materi Wayang</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        Damelan Salma kalayan asih ୨୧ 2026
+    </footer>
+
+</body>
+</html>
